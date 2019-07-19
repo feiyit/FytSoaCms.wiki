@@ -1,3 +1,4 @@
+为了更好的预读建议到Gitee查看：[https://gitee.com/feiyit/FytSoaCms/wikis/](https://gitee.com/feiyit/FytSoaCms/wikis/)  
 FytSoaCms系统基于NetCore2.2开发，后续会根据微软大大升级到3.X
 数据库采用的是Mysql5.7+版本，
 Orm使用的是SqlSugar 支持Mysql、Mssql、Pgsql、oracle等常用数据库
